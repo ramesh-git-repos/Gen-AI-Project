@@ -1,0 +1,17 @@
+2025-09-03 20:51:13,163 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 20:51:17,698 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 20:52:42,876 - com.genai.api - INFO - Indexing process started.
+2025-09-03 20:54:56,468 - com.genai.api - INFO - Indexing process started.
+2025-09-03 20:55:08,101 - com.genai.api - INFO - Indexing process started.
+2025-09-03 20:55:46,966 - com.genai.api - ERROR - Error in rag_qna: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 2 column 3 (char 4)
+2025-09-03 20:55:57,451 - com.genai.api - ERROR - Error in rag_qna: 'GenAIController' object has no attribute 'rag_qna_operations'
+2025-09-03 20:58:08,999 - com.genai.api - ERROR - Error in phi3_rag_qna: 'GenAIController' object has no attribute 'phi3_rag_qna_operations'
+2025-09-03 20:59:34,351 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 20:59:47,590 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:00:01,522 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:00:05,907 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:00:12,362 - com.genai.api - ERROR - Error in phi3_rag_qna: 'GenAIController' object has no attribute 'phi3_rag_qna_operations'
+2025-09-03 21:00:27,797 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:00:40,010 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:01:36,036 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
+2025-09-03 21:01:40,531 - com.genai.api - INFO - Starting GenAI Flask API Service from controllers/api.py
